@@ -1,0 +1,17 @@
+serial,brand,model,network,region,generic_serial
+A01-10001,Brand A,Model A1,4G,,
+A01-10002,Brand A,Model A2,5G,,
+A01-10101,Brand B,Model B1,4G,,
+A01-10102,Brand B,Model B2,5G,,
+A01-10201,Brand C,Model C1,4G,,
+A01-10202,Brand C,Model C2,5G,,
+A01-10301,Brand D,Model D1,4G,,
+A01-10302,Brand D,Model D2,5G,,
+A01-10401,Brand E,Model E1,4G,,
+A01-10402,Brand E,Model E2,5G,,
+A01-10501,Brand F,Model F1,4G,,
+A01-10502,Brand F,Model F2,5G,,
+A02-10001,Brand A,Model A1 CN,4G,CN,A01-10001
+A02-10101,Brand B,Model B1 CN,4G,CN,A01-10101
+A02-10201,Brand C,Model C1 IN,4G,IN,A01-10201
+A02-10301,Brand D,Model D1 IN,4G,IN,A01-10301
